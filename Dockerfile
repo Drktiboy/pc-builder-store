@@ -45,9 +45,6 @@ WORKDIR /app
 # Copy published app
 COPY --from=backend-builder /app/publish .
 
-# Create non-root user
-RUN adduser -u 1000 --disabled-password --gecos "" appuser && chown -R appuser /app
-USER appuser
 
 # Expose port (cloud providers use PORT env var, default 8080)
 EXPOSE 8080
