@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Mechanical Keyboard - Keychron K2 75% layout -->
+  <defs>
+    <linearGradient id="kb-case" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="50%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="kb-plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="keycap-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="50%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="keycap-accent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="rgb-underglow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="16%" stop-color="#f97316"/>
+      <stop offset="33%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#22c55e"/>
+      <stop offset="66%" stop-color="#06b6d4"/>
+      <stop offset="83%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="switch-stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <filter id="glow-rgb" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feFlood flood-color="#22d3ee" flood-opacity="0.3" result="glow"/>
+      <feComposite in="glow" in2="blur" operator="in" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-underglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feFlood flood-color="#a855f7" flood-opacity="0.4" result="glow"/>
+      <feComposite in="glow" in2="blur" operator="in" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Keyboard Case (aluminum) -->
+  <rect x="15" y="25" width="170" height="150" rx="6" fill="url(#kb-case)" stroke="#4b5563" stroke-width="2"/>
+
+  <!-- Plate -->
+  <rect x="20" y="30" width="160" height="140" rx="4" fill="url(#kb-plate)"/>
+
+  <!-- RGB Underglow (bottom edge) -->
+  <rect x="20" y="168" width="160" height="6" rx="0 0 4 4" fill="url(#rgb-underglow)" filter="url(#glow-underglow)" opacity="0.6"/>
+
+  <!-- Key Layout (75% - 84 keys) -->
+  <g font-family="Arial, sans-serif" font-size="3.5" font-weight="600" fill="#e5e7eb">
+    <!-- Row 1: Function Row -->
+    <g transform="translate(24, 36)">
+      <!-- ESC -->
+      <rect x="0" y="0" width="12" height="12" rx="2" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="6" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">ESC</text>
+      <!-- F1-F12 -->
+      <g id="fkeys">
+        <rect x="16" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="21" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F1</text>
+        <rect x="28" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="33" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F2</text>
+        <rect x="40" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="45" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F3</text>
+        <rect x="52" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="57" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F4</text>
+        <rect x="64" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="69" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F5</text>
+        <rect x="76" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="81" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F6</text>
+        <rect x="88" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="93" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F7</text>
+        <rect x="100" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="105" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F8</text>
+        <rect x="112" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="117" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F9</text>
+        <rect x="124" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="129" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F10</text>
+        <rect x="136" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="141" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F11</text>
+        <rect x="148" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="153" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">F12</text>
+        <!-- Del -->
+        <rect x="160" y="0" width="12" height="12" rx="2" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="166" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">DEL</text>
+      </g>
+    </g>
+
+    <!-- Row 2: Numbers -->
+    <g transform="translate(24, 52)">
+      <rect x="0" y="0" width="12" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="6" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">`</text>
+      <text x="6" y="13" text-anchor="middle" font-size="3" fill="#6b7280">~</text>
+
+      <g id="numkeys">
+        <rect x="14" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="19" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">1</text>
+        <text x="19" y="13" text-anchor="middle" font-size="3" fill="#6b7280">!</text>
+        <rect x="26" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="31" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">2</text>
+        <text x="31" y="13" text-anchor="middle" font-size="3" fill="#6b7280">@</text>
+        <rect x="38" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="43" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">3</text>
+        <text x="43" y="13" text-anchor="middle" font-size="3" fill="#6b7280">#</text>
+        <rect x="50" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="55" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">4</text>
+        <text x="55" y="13" text-anchor="middle" font-size="3" fill="#6b7280">$</text>
+        <rect x="62" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="67" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">5</text>
+        <text x="67" y="13" text-anchor="middle" font-size="3" fill="#6b7280">%</text>
+        <rect x="74" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="79" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">6</text>
+        <text x="79" y="13" text-anchor="middle" font-size="3" fill="#6b7280">^</text>
+        <rect x="86" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="91" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">7</text>
+        <text x="91" y="13" text-anchor="middle" font-size="3" fill="#6b7280">&amp;</text>
+        <rect x="98" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="103" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">8</text>
+        <text x="103" y="13" text-anchor="middle" font-size="3" fill="#6b7280">*</text>
+        <rect x="110" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="115" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">9</text>
+        <text x="115" y="13" text-anchor="middle" font-size="3" fill="#6b7280">(</text>
+        <rect x="122" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="127" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">0</text>
+        <text x="127" y="13" text-anchor="middle" font-size="3" fill="#6b7280">)</text>
+        <rect x="134" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="139" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">-</text>
+        <text x="139" y="13" text-anchor="middle" font-size="3" fill="#6b7280">_</text>
+        <rect x="146" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="151" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">=</text>
+        <text x="151" y="13" text-anchor="middle" font-size="3" fill="#6b7280">+</text>
+        <rect x="158" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="165" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">BKSP</text>
+      </g>
+    </g>
+
+    <!-- Row 3: QWERTY -->
+    <g transform="translate(26, 68)">
+      <rect x="0" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="7" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">TAB</text>
+
+      <g id="qwerty">
+        <rect x="16" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="21" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">Q</text>
+        <rect x="28" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="33" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">W</text>
+        <rect x="40" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="45" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">E</text>
+        <rect x="52" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="57" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">R</text>
+        <rect x="64" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="69" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">T</text>
+        <rect x="76" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="81" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">Y</text>
+        <rect x="88" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="93" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">U</text>
+        <rect x="100" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="105" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">I</text>
+        <rect x="112" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="117" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">O</text>
+        <rect x="124" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="129" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">P</text>
+        <rect x="136" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="141" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">[</text>
+        <text x="141" y="13" text-anchor="middle" font-size="3" fill="#6b7280">{</text>
+        <rect x="148" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="153" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">]</text>
+        <text x="153" y="13" text-anchor="middle" font-size="3" fill="#6b7280">}</text>
+        <rect x="160" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="167" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">\</text>
+        <text x="167" y="13" text-anchor="middle" font-size="3" fill="#6b7280">|</text>
+      </g>
+    </g>
+
+    <!-- Row 4: ASDF -->
+    <g transform="translate(28, 84)">
+      <rect x="0" y="0" width="16" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="8" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">CAPS</text>
+
+      <g id="asdf">
+        <rect x="18" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="23" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">A</text>
+        <rect x="30" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="35" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">S</text>
+        <rect x="42" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="47" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">D</text>
+        <rect x="54" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="59" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">F</text>
+        <rect x="66" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="71" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">G</text>
+        <rect x="78" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="83" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">H</text>
+        <rect x="90" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="95" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">J</text>
+        <rect x="102" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="107" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">K</text>
+        <rect x="114" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="119" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">L</text>
+        <rect x="126" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="131" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">;</text>
+        <text x="131" y="13" text-anchor="middle" font-size="3" fill="#6b7280">:</text>
+        <rect x="138" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="143" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">'</text>
+        <text x="143" y="13" text-anchor="middle" font-size="3" fill="#6b7280">"</text>
+        <rect x="150" y="0" width="22" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="161" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">ENTER</text>
+      </g>
+    </g>
+
+    <!-- Row 5: ZXCV -->
+    <g transform="translate(28, 100)">
+      <rect x="0" y="0" width="20" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="10" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">SHIFT</text>
+
+      <g id="zxcv">
+        <rect x="22" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="27" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">Z</text>
+        <rect x="34" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="39" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">X</text>
+        <rect x="46" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="51" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">C</text>
+        <rect x="58" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="63" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">V</text>
+        <rect x="70" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="75" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">B</text>
+        <rect x="82" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="87" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">N</text>
+        <rect x="94" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="99" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">M</text>
+        <rect x="106" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="111" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">,</text>
+        <text x="111" y="13" text-anchor="middle" font-size="3" fill="#6b7280">&lt;</text>
+        <rect x="118" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="123" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">.</text>
+        <text x="123" y="13" text-anchor="middle" font-size="3" fill="#6b7280">&gt;</text>
+        <rect x="130" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="135" y="9" text-anchor="middle" font-size="5" fill="#e5e7eb">/</text>
+        <text x="135" y="13" text-anchor="middle" font-size="3" fill="#6b7280">?</text>
+        <rect x="142" y="0" width="28" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="156" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">SHIFT</text>
+        <!-- Up Arrow -->
+        <rect x="172" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+        <text x="177" y="9" text-anchor="middle" font-size="6" fill="#22d3ee">▲</text>
+      </g>
+    </g>
+
+    <!-- Row 6: Bottom Row -->
+    <g transform="translate(24, 116)">
+      <rect x="0" y="0" width="18" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="9" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">CTRL</text>
+
+      <rect x="20" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="27" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">WIN</text>
+
+      <rect x="36" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="43" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">ALT</text>
+
+      <!-- Spacebar (large) -->
+      <rect x="52" y="0" width="72" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <!-- Spacebar stabilizer stems -->
+      <g fill="#111827">
+        <rect x="70" y="3" width="3" height="6" rx="0.5"/>
+        <rect x="100" y="3" width="3" height="6" rx="0.5"/>
+      </g>
+
+      <rect x="126" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="133" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">ALT</text>
+
+      <rect x="142" y="0" width="14" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="149" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">FN</text>
+
+      <rect x="158" y="0" width="18" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="167" y="9" text-anchor="middle" font-size="4" fill="#94a3b8">CTRL</text>
+
+      <!-- Arrow Keys -->
+      <rect x="178" y="-16" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="183" y="-7" text-anchor="middle" font-size="6" fill="#22d3ee">▲</text>
+      <rect x="166" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="171" y="9" text-anchor="middle" font-size="6" fill="#22d3ee">◀</text>
+      <rect x="178" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="183" y="9" text-anchor="middle" font-size="6" fill="#22d3ee">▼</text>
+      <rect x="190" y="0" width="10" height="12" rx="1.5" fill="url(#keycap-dark)" stroke="#4b5563" stroke-width="0.5"/>
+      <text x="195" y="9" text-anchor="middle" font-size="6" fill="#22d3ee">▶</text>
+    </g>
+  </g>
+
+  <!-- Accent Key (Escape) -->
+  <rect x="24" y="36" width="12" height="12" rx="2" fill="url(#keycap-accent)" stroke="#06b6d4" stroke-width="1" filter="url(#glow-rgb)"/>
+  <text x="30" y="45" text-anchor="middle" font-size="4" font-weight="900" fill="#0f172a">ESC</text>
+
+  <!-- Brand Logo -->
+  <text x="100" y="178" font-family="Arial Black, sans-serif" font-size="10" font-weight="900" fill="#22d3ee" text-anchor="middle" letter-spacing="1">KEYCHRON K2</text>
+  <text x="100" y="186" font-family="Arial, sans-serif" font-size="5" fill="#94a3b8" text-anchor="middle">75% • GATERON G PRO • RGB • MAC/WIN</text>
+
+  <!-- Connectivity Indicators -->
+  <g transform="translate(155, 28)">
+    <!-- Bluetooth -->
+    <path d="M0 10 L5 0 L10 10 L5 5 Z" fill="#22d3ee" opacity="0.8" filter="url(#glow-rgb)"/>
+    <text x="5" y="22" text-anchor="middle" font-size="4" fill="#22d3ee">BT</text>
+    <!-- Wireless 2.4G -->
+    <circle cx="20" cy="5" r="6" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+    <path d="M20 0 L20 10 M15 5 L25 5" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="20" y="22" text-anchor="middle" font-size="4" fill="#fbbf24">2.4G</text>
+    <!-- USB-C -->
+    <rect x="42" y="0" width="12" height="10" rx="1" fill="none" stroke="#94a3b8" stroke-width="1"/>
+    <text x="48" y="22" text-anchor="middle" font-size="4" fill="#94a3b8">USB-C</text>
+  </g>
+
+  <!-- Switch Type Indicator -->
+  <g transform="translate(20, 28)">
+    <rect x="0" y="0" width="30" height="10" rx="2" fill="url(#switch-stem)" opacity="0.8"/>
+    <text x="15" y="7" text-anchor="middle" font-size="4" font-weight="900" fill="#fff">RED</text>
+    <text x="15" y="18" text-anchor="middle" font-size="3.5" fill="#fbbf24">LINEAR</text>
+  </g>
+</svg>

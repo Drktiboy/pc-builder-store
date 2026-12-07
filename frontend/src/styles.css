@@ -1,0 +1,1302 @@
+/* ============================================================
+   PC Builder Store - Global Styles
+   Dark Gamer Theme with CSS Custom Properties
+   ============================================================ */
+
+:root {
+  /* ---- Colors - Dark Gamer Theme ---- */
+  --bg-body: #0f172a;           /* slate-950 - Main page background */
+  --bg-navbar: rgba(17, 24, 39, 0.95);  /* Dark glassmorphism navbar */
+  --bg-surface: #111827;        /* Elevated surfaces */
+  --bg-card: #0b1120;           /* Card backgrounds */
+  --bg-input: #1e293b;          /* Input backgrounds */
+  --bg-tertiary: #334155;       /* Borders, subtle elements */
+  --bg-hover: #475569;          /* Hover states */
+
+  --text-primary: #f1f5f9;      /* slate-100 - Primary text */
+  --text-secondary: #cbd5e1;    /* slate-300 - Secondary text */
+  --text-muted: #94a3b8;        /* slate-400 - Muted text */
+  --text-inverse: #0f172a;      /* For light backgrounds */
+
+  --accent-primary: #22d3ee;    /* cyan-400 - Primary accent */
+  --accent-primary-hover: #06b6d4; /* cyan-500 */
+  --accent-secondary: #a855f7;  /* purple-500 - Secondary accent */
+  --accent-tertiary: #f472b6;   /* pink-400 - Tertiary accent */
+
+  --success-color: #22c55e;     /* green-500 */
+  --warning-color: #fbbf24;     /* amber-400 */
+  --error-color: #ef4444;       /* red-500 */
+  --info-color: #3b82f6;        /* blue-500 */
+
+  --border-color: #334155;      /* slate-700 */
+  --border-focus: #22d3ee;      /* cyan-400 */
+
+  /* Alpha variants for glassmorphism */
+  --accent-primary-alpha: rgba(34, 211, 238, 0.15);
+  --accent-secondary-alpha: rgba(168, 85, 247, 0.15);
+  --warning-alpha: rgba(251, 191, 36, 0.15);
+  --error-alpha: rgba(239, 68, 68, 0.15);
+  --info-alpha: rgba(59, 130, 246, 0.15);
+  --success-alpha: rgba(34, 197, 94, 0.15);
+
+  /* ---- Shadows ---- */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.5), 0 8px 10px -6px rgb(0 0 0 / 0.3);
+  --shadow-glow: 0 0 20px rgb(34 211 238 / 0.3);
+  --shadow-glow-subtle: 0 0 12px rgb(34 211 238 / 0.2);
+  --shadow-inner: inset 0 2px 8px rgb(0 0 0 / 0.4);
+
+  /* ---- Radius ---- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  /* ---- Transitions ---- */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* ---- Theme Transitions ---- */
+  --theme-transition: 0.25s ease;
+
+  /* ---- Layout ---- */
+  --header-height: 64px;
+  --sidebar-width: 280px;
+  --max-content-width: 1400px;
+
+  /* ---- Typography ---- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+}
+
+/* ============================================================
+   Light Theme Override
+   ============================================================ */
+
+[data-theme="light"] {
+  /* ---- Colors - Light Clean Theme ---- */
+  --bg-body: #f1f5f9;                    /* slate-100 - Main page background */
+  --bg-navbar: rgba(255, 255, 255, 0.92); /* White glassmorphism navbar */
+  --bg-surface: #ffffff;                 /* Elevated surfaces */
+  --bg-card: #ffffff;                    /* Card backgrounds */
+  --bg-input: #f8fafc;                   /* Input backgrounds */
+  --bg-tertiary: #f1f5f9;                /* Borders, subtle elements */
+  --bg-hover: #e2e8f0;                   /* Hover states */
+
+  --text-primary: #0f172a;               /* slate-950 - Primary text */
+  --text-secondary: #334155;             /* slate-700 - Secondary text */
+  --text-muted: #64748b;                 /* slate-500 - Muted text */
+  --text-inverse: #f8fafc;               /* For dark backgrounds */
+
+  --accent-primary: #06b6d4;             /* cyan-500 - Primary accent */
+  --accent-primary-hover: #0891b2;       /* cyan-600 */
+  --accent-secondary: #9333ea;           /* purple-600 - Secondary accent */
+  --accent-tertiary: #ec4899;            /* pink-500 - Tertiary accent */
+
+  --success-color: #16a34a;              /* green-600 */
+  --warning-color: #ca8a04;              /* yellow-600 */
+  --error-color: #dc2626;                /* red-600 */
+  --info-color: #2563eb;                 /* blue-600 */
+
+  --border-color: #e2e8f0;               /* slate-200 */
+  --border-focus: #06b6d4;               /* cyan-500 */
+
+  /* Search input specific */
+  --search-input-bg: #f8fafc;
+  --search-input-border: #cbd5e1;
+  --search-input-text: #0f172a;
+
+  /* Alpha variants for glassmorphism */
+  --accent-primary-alpha: rgba(6, 182, 212, 0.12);
+  --accent-secondary-alpha: rgba(147, 51, 234, 0.12);
+  --warning-alpha: rgba(202, 138, 4, 0.12);
+  --error-alpha: rgba(220, 38, 38, 0.12);
+  --info-alpha: rgba(37, 99, 235, 0.12);
+  --success-alpha: rgba(22, 163, 74, 0.12);
+
+  /* ---- Shadows ---- */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+  --shadow-glow: 0 0 20px rgb(6 182 212 / 0.25);
+  --shadow-glow-subtle: 0 0 12px rgb(6 182 212 / 0.15);
+  --shadow-inner: inset 0 2px 8px rgb(0 0 0 / 0.05);
+}
+
+/* ============================================================
+   Theme Transition for Smooth Switching
+   ============================================================ */
+
+* {
+  transition: background-color var(--theme-transition),
+              border-color var(--theme-transition),
+              color var(--theme-transition),
+              box-shadow var(--theme-transition);
+}
+
+/* ============================================================
+   Reset & Base
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: var(--bg-body);
+  min-height: 100vh;
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bg-hover);
+}
+
+/* ============================================================
+   Typography
+   ============================================================ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+h2 { font-size: clamp(1.5rem, 4vw, 2.25rem); }
+h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); }
+h4 { font-size: clamp(1.125rem, 2.5vw, 1.5rem); }
+h5 { font-size: clamp(1rem, 2vw, 1.25rem); }
+h6 { font-size: clamp(0.875rem, 1.5vw, 1rem); }
+
+p {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--accent-primary-hover);
+}
+
+/* ============================================================
+   Form Elements
+   ============================================================ */
+
+input, textarea, select, button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.375rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="search"],
+textarea,
+select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="password"]:hover,
+input[type="number"]:hover,
+input[type="search"]:hover,
+textarea:hover,
+select:hover {
+  border-color: var(--bg-hover);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="search"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgb(34 211 238 / 0.2);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: 1.125rem;
+  height: 1.125rem;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+}
+
+/* ============================================================
+   Buttons - Cyan-Indigo Gradient with Glow
+   ============================================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Primary - Cyan to Indigo gradient with glow */
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  color: var(--text-inverse);
+  box-shadow: 0 2px 8px rgb(34 211 238 / 0.25);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--accent-primary-hover) 0%, #9333ea 100%);
+  box-shadow: 0 4px 16px rgb(34 211 238 / 0.4), 0 0 24px rgb(34 211 238 / 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--bg-hover);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent-primary);
+  border: 1px solid var(--accent-primary);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.btn-danger {
+  background: var(--error-color);
+  color: white;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+}
+
+/* Icon button */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  border: none;
+}
+
+.btn-icon:hover:not(:disabled) {
+  background: var(--accent-primary-alpha);
+  color: var(--accent-primary);
+}
+
+.btn-icon.danger:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--error-color);
+}
+
+.btn-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ============================================================
+   Cards - Glassmorphism with Cyan Border Glow & Elevation
+   ============================================================ */
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+}
+
+.card:hover {
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-xl), var(--shadow-glow-subtle);
+  transform: translateY(-3px);
+}
+
+/* ============================================================
+   Badges
+   ============================================================ */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.badge-primary {
+  background: var(--accent-primary-alpha);
+  color: var(--accent-primary);
+  border: 1px solid rgb(34 211 238 / 0.3);
+}
+
+.badge-secondary {
+  background: var(--accent-secondary-alpha);
+  color: var(--accent-secondary);
+  border: 1px solid rgb(168 85 247 / 0.3);
+}
+
+.badge-success {
+  background: var(--success-alpha);
+  color: var(--success-color);
+  border: 1px solid rgb(34 197 94 / 0.3);
+}
+
+.badge-warning {
+  background: var(--warning-alpha);
+  color: var(--warning-color);
+  border: 1px solid rgb(251 191 36 / 0.3);
+}
+
+.badge-error {
+  background: var(--error-alpha);
+  color: var(--error-color);
+  border: 1px solid rgb(239 68 68 / 0.3);
+}
+
+.badge-info {
+  background: var(--info-alpha);
+  color: var(--info-color);
+  border: 1px solid rgb(59 130 246 / 0.3);
+}
+
+/* ============================================================
+   Grid System
+   ============================================================ */
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+.grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-cols-5 { grid-template-columns: repeat(5, 1fr); }
+.grid-cols-6 { grid-template-columns: repeat(6, 1fr); }
+
+/* Responsive grid */
+@media (max-width: 1200px) {
+  .grid-cols-5, .grid-cols-4 { grid-template-columns: repeat(3, 1fr); }
+  .grid-cols-6 { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .grid-cols-3, .grid-cols-4, .grid-cols-5, .grid-cols-6 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .grid-cols-2, .grid-cols-3, .grid-cols-4, .grid-cols-5, .grid-cols-6 { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   Layout Utilities
+   ============================================================ */
+
+.container {
+  width: 100%;
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+.gap-8 { gap: 2rem; }
+
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.min-h-screen { min-height: 100vh; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ============================================================
+   Animations
+   ============================================================ */
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes dropdownIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================================
+   New Animations for Micro-interactions
+   ============================================================ */
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes elevate {
+  from {
+    transform: translateY(0);
+    box-shadow: var(--shadow-md);
+  }
+  to {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl), var(--shadow-glow-subtle);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 12px rgb(34 197 94 / 0.3), 0 0 24px rgb(34 197 94 / 0.15);
+  }
+  50% {
+    box-shadow: 0 0 20px rgb(34 197 94 / 0.5), 0 0 32px rgb(34 197 94 / 0.25);
+  }
+}
+
+@keyframes buttonShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Staggered entrance animation delays */
+.stagger-1 { animation-delay: 0ms; }
+.stagger-2 { animation-delay: 80ms; }
+.stagger-3 { animation-delay: 160ms; }
+.stagger-4 { animation-delay: 240ms; }
+.stagger-5 { animation-delay: 320ms; }
+.stagger-6 { animation-delay: 400ms; }
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.5s ease-out forwards;
+  opacity: 0;
+}
+
+.animate-elevate:hover {
+  animation: elevate 0.25s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+.animate-button-shimmer {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  background-size: 200% 100%;
+  animation: buttonShimmer 2.5s ease-in-out infinite;
+}
+
+.animate-button-shimmer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.animate-button-shimmer:hover::before {
+  opacity: 1;
+}
+
+.animate-spin { animation: spin 1s linear infinite; }
+.animate-shimmer { animation: shimmer 1.5s infinite; }
+.animate-slide-in { animation: slideIn 0.3s ease-out; }
+.animate-fade-in { animation: fadeIn 0.3s ease-out; }
+.animate-pulse { animation: pulse 2s infinite; }
+
+/* ============================================================
+   Print
+   ============================================================ */
+
+@media print {
+  .no-print { display: none !important; }
+}
+
+/* ============================================================
+   SVG Icons in Buttons - Fixed Size
+   ============================================================ */
+
+button svg,
+.btn svg,
+button .btn-icon,
+.btn .btn-icon {
+  width: 18px !important;
+  height: 18px !important;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* ============================================================
+   Navbar & Filter Bar - Glassmorphism
+   ============================================================ */
+
+.navbar,
+.filters-section,
+.spec-filters,
+.catalog-toolbar,
+.sidebar-header,
+.panel-header,
+.admin-header,
+.logistics-header,
+.cart-header {
+  background: var(--bg-navbar);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* ============================================================
+   Product Image Wrapper - Showcase Style (Vitrina)
+   ============================================================ */
+
+.product-image-wrapper,
+.hardware-illustration-wrapper,
+.item-image-wrapper {
+  position: relative;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  overflow: hidden;
+  padding: 14px; /* internal padding for showcase effect */
+  box-shadow: var(--shadow-inner);
+}
+
+.product-image,
+.hardware-illustration,
+.item-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* contain for showcase look */
+  border-radius: var(--radius-lg);
+  background: transparent;
+  transition: transform var(--transition-slow);
+}
+
+.product-card:hover .product-image,
+.product-card:hover .hardware-illustration,
+.cart-item:hover .item-image {
+  transform: scale(1.04);
+}
+
+/* Admin product thumbnail */
+.product-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tertiary);
+  padding: 4px;
+  transition: transform var(--transition-fast);
+}
+
+.admin-table tbody tr:hover .product-thumb {
+  transform: scale(1.1);
+}
+
+/* ============================================================
+   Tables - Tabular Numbers for Prices
+   ============================================================
+
+.admin-table,
+.logistics-table,
+.cart-items,
+.receipt-table,
+.detail-table,
+.build-check-stats {
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-table th,
+.logistics-table th,
+.receipt-table th,
+.detail-table th {
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-tertiary);
+  white-space: nowrap;
+}
+
+.admin-table td,
+.logistics-table td,
+.receipt-table td,
+.detail-table td {
+  color: var(--text-secondary);
+}
+
+.admin-table tbody tr:hover,
+.logistics-table tbody tr:hover {
+  background: var(--bg-tertiary);
+}
+
+/* Price cells */
+.price,
+.subtotal-value,
+.kpi-value,
+.stat-value,
+.total-amount,
+.summary-line.total span:last-child,
+.receipt-line.total span:last-child {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono), var(--font-sans);
+}
+
+/* Wallet balance */
+.wallet-balance,
+.wallet-balance-info strong {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono), var(--font-sans);
+}
+
+/* ============================================================
+   KPI Cards - Cleaner borders, better spacing
+   ============================================================ */
+
+.kpi-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.kpi-card:hover {
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-lg), var(--shadow-glow-subtle);
+  transform: translateY(-2px);
+}
+
+.kpi-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+}
+
+.kpi-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ============================================================
+   Modal - Glassmorphism backdrop
+   ============================================================ */
+
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.modal-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl), var(--shadow-glow);
+}
+
+/* ============================================================
+   Dropdown - Glassmorphism
+   ============================================================ */
+
+.user-dropdown,
+.cart-dropdown {
+  background: var(--bg-navbar);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-xl);
+}
+
+/* ============================================================
+   Build Check Panel
+   ============================================================ */
+
+.build-check-panel {
+  background: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-normal), background var(--transition-normal);
+}
+
+.build-check-panel.compatible {
+  border-color: var(--success-color);
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.08), rgba(34, 197, 94, 0.04));
+}
+
+.build-check-panel.incompatible {
+  border-color: var(--error-color);
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.08), rgba(239, 68, 68, 0.04));
+}
+
+/* ============================================================
+   Summary Card (Cart)
+   ============================================================ */
+
+.summary-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+}
+
+/* ============================================================
+   Cart Item - Refined
+   ============================================================ */
+
+.cart-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cart-item:hover {
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-md), var(--shadow-glow-subtle);
+  transform: translateY(-3px);
+}
+
+.item-image-wrapper {
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  border-radius: var(--radius-lg);
+  padding: 8px;
+  box-shadow: var(--shadow-inner);
+}
+
+/* ============================================================
+   Spec Badges
+   ============================================================ */
+
+.spec-badge {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.spec-badge.socket { border-color: var(--accent-primary); color: var(--accent-primary); }
+.spec-badge.socket svg { color: var(--accent-primary); }
+.spec-badge.ram { border-color: var(--accent-secondary); color: var(--accent-secondary); }
+.spec-badge.ram svg { color: var(--accent-secondary); }
+.spec-badge.wattage { border-color: var(--warning-color); color: var(--warning-color); }
+.spec-badge.wattage svg { color: var(--warning-color); }
+.spec-badge.psu { border-color: var(--success-color); color: var(--success-color); }
+.spec-badge.psu svg { color: var(--success-color); }
+
+/* ============================================================
+   Status Badges
+   ============================================================ */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.status-badge.active,
+.status-pedido-confirmado,
+.status-valid { background: var(--success-alpha); color: var(--success-color); }
+.status-badge.inactive,
+.status-invalid { background: var(--bg-tertiary); color: var(--text-muted); }
+.status-preparación,
+.status-warning { background: var(--warning-alpha); color: var(--warning-color); }
+.status-empaque { background: var(--accent-secondary-alpha); color: var(--accent-secondary); }
+.status-enviado { background: var(--accent-primary-alpha); color: var(--accent-primary); }
+.status-entregado { background: var(--success-alpha); color: var(--success-color); }
+.status-sin-envío { background: var(--bg-tertiary); color: var(--text-muted); }
+
+/* Stock badges */
+.stock-out { color: var(--error-color); font-weight: 600; }
+.stock-low { color: var(--warning-color); font-weight: 600; }
+
+/* ============================================================
+   Form Inputs - Enhanced focus
+   ============================================================ */
+
+.form-input,
+.form-select,
+.form-textarea,
+.filter-input,
+.filter-select,
+.coupon-input,
+.search-input,
+.qty-select,
+.spec-select,
+.status-select {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus,
+.filter-input:focus,
+.filter-select:focus,
+.coupon-input:focus,
+.search-input:focus,
+.qty-select:focus,
+.spec-select:focus,
+.status-select:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgb(34 211 238 / 0.2);
+}
+
+/* ============================================================
+   Category Chips
+   ============================================================ */
+
+.chip {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.chip:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  background: var(--bg-hover);
+}
+
+.chip.active {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  border-color: transparent;
+  color: var(--text-inverse);
+}
+
+/* ============================================================
+
+   Empty States
+   ============================================================ */
+
+.empty-cart,
+.empty-state {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+}
+
+/* ============================================================
+   Skeleton Loading
+   ============================================================ */
+
+.skeleton-image,
+.skeleton-line {
+  background: linear-gradient(90deg, var(--bg-tertiary) 25%, var(--bg-secondary) 50%, var(--bg-tertiary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+
+.skeleton-row {
+  background: linear-gradient(90deg, var(--bg-tertiary) 25%, var(--bg-secondary) 50%, var(--bg-tertiary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+
+/* ============================================================
+   Hardware illustration fallback
+   ============================================================ */
+
+.hardware-illustration {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+}
+
+.hardware-illustration-wrapper {
+  position: relative;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  overflow: hidden;
+  padding: 1.5rem;
+}
+
+/* ============================================================
+   Coupon Applied
+   ============================================================ */
+
+.applied-coupon {
+  background: var(--success-alpha);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: var(--radius-md);
+}
+
+/* ============================================================
+   Wallet Balance Info
+   ============================================================ */
+
+.wallet-balance-info {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+}
+
+/* ============================================================
+   Receipt
+   ============================================================ */
+
+.receipt-table,
+.receipt-totals,
+.receipt-shipment {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-lg);
+}
+
+/* ============================================================
+   Shipment Timeline
+   ============================================================ */
+
+.timeline-step.current .timeline-marker {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--accent-primary-alpha);
+}
+
+/* ============================================================
+   Action Buttons
+   ============================================================ */
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* ============================================================
+   Category Filter Chips Container
+   ============================================================ */
+
+.category-chips,
+.spec-filters {
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+}
+
+/* ============================================================
+   Sort Select
+   ============================================================ */
+
+.sort-select select {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+}
+
+/* ============================================================
+   Search Input
+   ============================================================ */
+
+.search-input {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+}
+
+/* ============================================================
+   Cart Link
+   ============================================================ */
+
+.cart-link {
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+
+.cart-link:hover {
+  background: var(--bg-secondary);
+  color: var(--accent-primary);
+}
+
+/* ============================================================
+   User Button
+   ============================================================ */
+
+.user-btn {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+
+.user-btn:hover {
+  border-color: var(--accent-primary);
+  background: var(--accent-primary-alpha);
+}
+
+/* ============================================================
+   Table Wrapper
+   ============================================================ */
+
+.table-wrapper {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  overflow-x: auto;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-image-wrapper,
+  .hardware-illustration-wrapper {
+    padding: 10px;
+  }
+
+  .item-image-wrapper {
+    padding: 6px;
+  }
+
+  .modal-container {
+    margin: 1rem;
+    max-height: calc(100vh - 2rem);
+  }
+}
+
+/* Fix definitivo: evita que las tarjetas desaparezcan al pasar el cursor */
+.animate-fade-slide-up,
+.animate-elevate,
+.cart-item,
+.product-card,
+.suggestion-card,
+.benefit-card,
+.kpi-card {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.animate-elevate:hover,
+.cart-item:hover,
+.product-card:hover,
+.suggestion-card:hover,
+.benefit-card:hover {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: translateY(-3px) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+}
