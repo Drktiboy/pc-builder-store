@@ -51,3 +51,5 @@ EXPOSE 8080
 
 # Run the app
 ENTRYPOINT ["dotnet", "PCBuilder.API.dll"]
+
+COPY backend/pcbuilder.db ./pcbuilder.db
